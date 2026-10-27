@@ -18,8 +18,8 @@
 #include <stdio.h>
 
 int maior_de_tres(int a, int b, int c) {
-    /* SEU CODIGO AQUI */
-    return 0;
+    int greater = a > b ? a : b;
+    return greater > c ? greater : c;
 }
 
 /* O main abaixo so e usado no "make run". Os testes ignoram ele. */

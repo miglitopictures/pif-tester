@@ -24,7 +24,6 @@
 #include <math.h>
 
 int degraus(float degrau_cm, float altura_m) {
-    /* SEU CODIGO AQUI */
     return ceil((altura_m * 100) / degrau_cm);
 }
 

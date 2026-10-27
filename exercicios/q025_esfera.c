@@ -22,7 +22,6 @@
 #define PI 3.141593
 
 float area_esfera(float r) {
-    /* SEU CODIGO AQUI */
     return 4 * PI * r * r;
 }
 

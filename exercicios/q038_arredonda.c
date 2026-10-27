@@ -21,10 +21,12 @@
  */
 #include <stdio.h>
 
-int arredonda(float x) {
-    /* SEU CODIGO AQUI */
-    return -1;
-}
+// int arredonda(float x) {
+//     float resto = x - (int) x;
+//     if (resto >= 0.5) { x += (1 - resto); }
+//     else { x -= resto; }
+//     return x;
+// }
 
 /* O main abaixo so e usado no "make run". Os testes ignoram ele. */
 #ifndef PIF_TEST

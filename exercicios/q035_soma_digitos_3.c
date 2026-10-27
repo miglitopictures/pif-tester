@@ -22,6 +22,7 @@
 
 int soma_digitos_3(int n) {
     int soma = 0;
+    
     // vamos imaginar o numero 362: 
 
     // n = 362
@@ -44,13 +45,16 @@ int soma_digitos_3(int n) {
 }
 
 // dito isso, podemos generalizar um pouco
-int soma_digitos(int n) {
+int soma_digitos_x(int n) {
     int soma = 0;
-    while (n >= 10) {
+
+    while (n > 0) {
+        // somamos o ultimo digito
         soma = soma + (n % 10);
+        // descartamos digito somado
         n = n / 10;
     }
-    soma = soma + n;
+
     return soma;
 }
 
