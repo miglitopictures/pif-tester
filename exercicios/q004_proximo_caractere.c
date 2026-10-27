@@ -18,8 +18,7 @@
 #include <stdio.h>
 
 char proximo_caractere(char c) {
-    /* SEU CODIGO AQUI */
-    return '?';
+    return c + 1;
 }
 
 /* O main abaixo so e usado no "make run". Os testes ignoram ele. */
