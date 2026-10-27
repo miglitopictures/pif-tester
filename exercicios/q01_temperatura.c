@@ -22,11 +22,13 @@
 #include <stdio.h>
 
 float celsius_para_fahrenheit(float c) {
-    return (c * 9/5) + 32;
+    /* SEU CODIGO AQUI */
+    return 0;
 }
 
 float celsius_para_kelvin(float c) {
-    return c + 273.15;
+    /* SEU CODIGO AQUI */
+    return 0;
 }
 
 /* O main abaixo so e usado no "make run". Os testes ignoram ele. */
