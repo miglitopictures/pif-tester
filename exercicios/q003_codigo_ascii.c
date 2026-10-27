@@ -21,8 +21,7 @@
 #include <stdio.h>
 
 int codigo_ascii(char c) {
-    /* SEU CODIGO AQUI */
-    return 0;
+    return (int) c;
 }
 
 /* O main abaixo so e usado no "make run". Os testes ignoram ele. */

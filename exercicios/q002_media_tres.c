@@ -20,8 +20,7 @@
 #include <stdio.h>
 
 float media_tres(float a, float b, float c) {
-    /* SEU CODIGO AQUI */
-    return -1;
+    return (a + b + c) / 3;
 }
 
 /* O main abaixo so e usado no "make run". Os testes ignoram ele. */

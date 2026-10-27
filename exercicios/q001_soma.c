@@ -17,8 +17,7 @@
 #include <stdio.h>
 
 int soma(int a, int b) {
-    /* SEU CODIGO AQUI */
-    return -1;
+    return a+b;
 }
 
 /* O main abaixo so e usado no "make run". Os testes ignoram ele. */

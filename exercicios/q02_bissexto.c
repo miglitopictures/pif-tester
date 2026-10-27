@@ -20,8 +20,11 @@
 #include <stdio.h>
 
 int eh_bissexto(int ano) {
-    /* SEU CODIGO AQUI */
-    return -1;
+    int divisivel_por_400 = (ano % 400 == 0);
+    int divisivel_por_4 = (ano % 4 == 0);
+    int divisivel_por_100 = (ano % 100 == 0);
+    
+    return divisivel_por_400 || (divisivel_por_4 && !divisivel_por_100);
 }
 
 /* O main abaixo so e usado no "make run". Os testes ignoram ele. */

@@ -23,12 +23,12 @@
 
 float celsius_para_fahrenheit(float c) {
     /* SEU CODIGO AQUI */
-    return 0;
+    return (c * 9/5) + 32;
 }
 
 float celsius_para_kelvin(float c) {
     /* SEU CODIGO AQUI */
-    return 0;
+    return c + 273.15;
 }
 
 /* O main abaixo so e usado no "make run". Os testes ignoram ele. */
