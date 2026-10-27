@@ -1,28 +1,22 @@
 # Monitoria PIF - CESAR School
-#   make test          roda todos os testes e mostra sua media
-#   make test Q=03     roda so os testes da questao 03
-#   make run Q=03      compila e roda o seu main() da questao 03
-#   make list          lista as questoes
-#   make clean         apaga os binarios gerados
-
-CC ?= gcc
-CFLAGS = -std=c99 -Wall
+#   make test              roda todas as questoes e mostra sua media
+#   make test Q=12         roda so os testes da questao 12
+#   make test CAP=3        roda so as questoes do capitulo 3
+#   make test VERBOSO=1    mostra cada caso de teste de todas as questoes
+#   make run Q=12          compila e roda o seu main() da questao 12
+#   make list [CAP=3]      lista as questoes
+#   make clean             apaga os binarios gerados
 
 .PHONY: test run list clean
 
 test:
-	@bash scripts/testar.sh $(Q) || true
+	@Q="$(Q)" CAP="$(CAP)" VERBOSO="$(VERBOSO)" bash scripts/testar.sh || true
 
 run:
-ifndef Q
-	@echo "Informe a questao. Ex: make run Q=03"; exit 1
-else
-	@mkdir -p build
-	@$(CC) $(CFLAGS) -o build/run_q$(Q) exercicios/q$(Q)_*.c -lm && ./build/run_q$(Q)
-endif
+	@Q="$(Q)" bash scripts/rodar.sh
 
 list:
-	@ls exercicios | sed -E 's/q([0-9]+)_(.*)\.c/  \1 - \2/'
+	@CAP="$(CAP)" bash scripts/listar.sh
 
 clean:
 	@rm -rf build
