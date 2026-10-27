@@ -20,13 +20,11 @@
 #include <stdio.h>
 
 float metros_arame(float comp, float larg) {
-    /* SEU CODIGO AQUI */
-    return 0;
+    return 3 * ((comp * 2) + (larg * 2));
 }
 
 float custo_cerca(float comp, float larg, float preco) {
-    /* SEU CODIGO AQUI */
-    return 0;
+    return metros_arame(comp, larg) * preco;
 }
 
 /* O main abaixo so e usado no "make run". Os testes ignoram ele. */

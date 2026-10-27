@@ -23,12 +23,11 @@
 
 float area_esfera(float r) {
     /* SEU CODIGO AQUI */
-    return 0;
+    return 4 * PI * r * r;
 }
 
 float volume_esfera(float r) {
-    /* SEU CODIGO AQUI */
-    return 0;
+    return (4.0/3.0) * PI * r * r * r;
 }
 
 /* O main abaixo so e usado no "make run". Os testes ignoram ele. */

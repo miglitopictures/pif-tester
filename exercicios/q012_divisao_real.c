@@ -21,8 +21,7 @@
 #include <stdio.h>
 
 float divisao_real(int a, int b) {
-    /* SEU CODIGO AQUI */
-    return 0;
+    return (float) a / b;
 }
 
 /* O main abaixo so e usado no "make run". Os testes ignoram ele. */

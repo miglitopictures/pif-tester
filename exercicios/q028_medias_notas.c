@@ -22,13 +22,11 @@
 #include <stdio.h>
 
 float media_simples(float n1, float n2, float n3, float n4) {
-    /* SEU CODIGO AQUI */
-    return 0;
+    return (n1 + n2 + n3 + n4) / 4;
 }
 
 float media_ponderada(float n1, float n2, float n3, float n4) {
-    /* SEU CODIGO AQUI */
-    return 0;
+    return (n1 + n2 + (2*n3) + (2*n4)) / (1+1+2+2);
 }
 
 /* O main abaixo so e usado no "make run". Os testes ignoram ele. */

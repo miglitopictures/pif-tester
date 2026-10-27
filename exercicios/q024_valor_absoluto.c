@@ -17,8 +17,7 @@
 #include <stdio.h>
 
 int valor_absoluto(int n) {
-    /* SEU CODIGO AQUI */
-    return -1;
+    return n < 0 ? -n : n;
 }
 
 /* O main abaixo so e usado no "make run". Os testes ignoram ele. */

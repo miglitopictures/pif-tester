@@ -19,8 +19,10 @@
 #include <stdio.h>
 
 float salario_liquido(float base) {
-    /* SEU CODIGO AQUI */
-    return -1;
+    float gratificacao = base * 0.05;
+    float imposto = base * 0.07;
+    // liquido
+    return base + gratificacao - imposto;
 }
 
 /* O main abaixo so e usado no "make run". Os testes ignoram ele. */

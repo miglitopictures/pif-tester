@@ -18,18 +18,15 @@
 #include <stdio.h>
 
 int horas_de(int s) {
-    /* SEU CODIGO AQUI */
-    return -1;
+    return s / (60 * 60);
 }
 
 int minutos_de(int s) {
-    /* SEU CODIGO AQUI */
-    return -1;
+    return (s / 60) % 60;
 }
 
 int segundos_de(int s) {
-    /* SEU CODIGO AQUI */
-    return -1;
+    return s % 60;
 }
 
 /* O main abaixo so e usado no "make run". Os testes ignoram ele. */

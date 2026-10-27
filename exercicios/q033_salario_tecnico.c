@@ -19,13 +19,14 @@
 #include <stdio.h>
 
 float salario_bruto_tecnico(int dias) {
-    /* SEU CODIGO AQUI */
-    return 0;
+    return dias * 45;
 }
 
 float salario_liquido_tecnico(int dias) {
-    /* SEU CODIGO AQUI */
-    return 0;
+    float base = salario_bruto_tecnico(dias);
+    float gratificacao = base * 0.05;
+    float imposto = base * 0.08;
+    return base + gratificacao - imposto;
 }
 
 /* O main abaixo so e usado no "make run". Os testes ignoram ele. */

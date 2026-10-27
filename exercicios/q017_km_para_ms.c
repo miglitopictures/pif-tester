@@ -18,8 +18,7 @@
 #include <stdio.h>
 
 float kmh_para_ms(float kmh) {
-    /* SEU CODIGO AQUI */
-    return 0;
+    return kmh / 3.6;
 }
 
 /* O main abaixo so e usado no "make run". Os testes ignoram ele. */

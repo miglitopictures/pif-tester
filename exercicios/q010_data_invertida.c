@@ -23,7 +23,7 @@
 
 int data_invertida(int dia, int mes, int ano) {
     /* SEU CODIGO AQUI */
-    return 0;
+    return (ano * 10000) + (mes * 100) + (dia);
 }
 
 /* O main abaixo so e usado no "make run". Os testes ignoram ele. */

@@ -19,8 +19,7 @@
 #include <stdio.h>
 
 int dias_para_segundos(int dias) {
-    /* SEU CODIGO AQUI */
-    return -1;
+    return dias * 24 * 60 * 60;
 }
 
 /* O main abaixo so e usado no "make run". Os testes ignoram ele. */

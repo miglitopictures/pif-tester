@@ -18,8 +18,7 @@
 #include <stdio.h>
 
 float area_retangulo(float base, float altura) {
-    /* SEU CODIGO AQUI */
-    return 0;
+    return base * altura;
 }
 
 /* O main abaixo so e usado no "make run". Os testes ignoram ele. */

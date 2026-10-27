@@ -25,7 +25,7 @@
 
 int degraus(float degrau_cm, float altura_m) {
     /* SEU CODIGO AQUI */
-    return 0;
+    return ceil((altura_m * 100) / degrau_cm);
 }
 
 /* O main abaixo so e usado no "make run". Os testes ignoram ele. */

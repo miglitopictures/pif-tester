@@ -19,13 +19,12 @@
 #include <stdio.h>
 
 float salario_bruto_encanador(int dias) {
-    /* SEU CODIGO AQUI */
-    return 0;
+    return dias * 30;
 }
 
 float salario_liquido_encanador(int dias) {
-    /* SEU CODIGO AQUI */
-    return 0;
+    float desconto_porcento = 8;
+    return salario_bruto_encanador(dias) * (1 - desconto_porcento/100);
 }
 
 /* O main abaixo so e usado no "make run". Os testes ignoram ele. */

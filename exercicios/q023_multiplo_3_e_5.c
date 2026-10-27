@@ -17,8 +17,7 @@
 #include <stdio.h>
 
 int multiplo_de_3_e_5(int n) {
-    /* SEU CODIGO AQUI */
-    return -1;
+    return !(n % 3) && !(n % 5);
 }
 
 /* O main abaixo so e usado no "make run". Os testes ignoram ele. */

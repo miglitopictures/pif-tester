@@ -20,8 +20,8 @@
 #include <stdio.h>
 
 int eh_impar(int n) {
-    /* SEU CODIGO AQUI */
-    return -1;
+    int resto = n % 2;
+    return resto == 1 || resto == -1;
 }
 
 /* O main abaixo so e usado no "make run". Os testes ignoram ele. */

@@ -21,8 +21,7 @@
 #include <stdio.h>
 
 int esta_no_intervalo(int x, int a, int b) {
-    /* SEU CODIGO AQUI */
-    return -1;
+    return a <= x && x <= b;
 }
 
 /* O main abaixo so e usado no "make run". Os testes ignoram ele. */

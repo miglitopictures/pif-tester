@@ -19,8 +19,7 @@
 #include <math.h>
 
 float hipotenusa(float a, float b) {
-    /* SEU CODIGO AQUI */
-    return 0;
+    return sqrt(pow(a, 2) + pow(b, 2));
 }
 
 /* O main abaixo so e usado no "make run". Os testes ignoram ele. */

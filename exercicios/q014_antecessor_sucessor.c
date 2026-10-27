@@ -22,13 +22,13 @@
 #include <stdio.h>
 
 int antecessor(int n) {
-    /* SEU CODIGO AQUI */
-    return -999;
+    n--;
+    return n;
 }
 
 int sucessor(int n) {
-    /* SEU CODIGO AQUI */
-    return -999;
+    n++;
+    return n;
 }
 
 /* O main abaixo so e usado no "make run". Os testes ignoram ele. */

@@ -21,13 +21,11 @@
 #include <stdio.h>
 
 int quadrado(int n) {
-    /* SEU CODIGO AQUI */
-    return -1;
+    return n * n;
 }
 
 float decima_parte(int n) {
-    /* SEU CODIGO AQUI */
-    return -1;
+    return (float) n / 10;
 }
 
 /* O main abaixo so e usado no "make run". Os testes ignoram ele. */

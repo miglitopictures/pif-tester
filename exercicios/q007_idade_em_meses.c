@@ -18,8 +18,7 @@
 #include <stdio.h>
 
 int idade_em_meses(int anos, int meses) {
-    /* SEU CODIGO AQUI */
-    return 0;
+    return (anos * 12) + meses;
 }
 
 /* O main abaixo so e usado no "make run". Os testes ignoram ele. */

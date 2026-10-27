@@ -21,8 +21,8 @@
 #include <math.h>
 
 double area_heron(double a, double b, double c) {
-    /* SEU CODIGO AQUI */
-    return 0;
+    double p = (a + b + c) / 2.0;
+    return sqrt(p * (p - a) * (p - b) * (p - c));
 }
 
 /* O main abaixo so e usado no "make run". Os testes ignoram ele. */

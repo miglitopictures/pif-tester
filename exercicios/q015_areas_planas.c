@@ -19,12 +19,12 @@
 
 float area_quadrado(float lado) {
     /* SEU CODIGO AQUI */
-    return 0;
+    return lado * lado;
 }
 
 float area_triangulo_retangulo(float base, float altura) {
     /* SEU CODIGO AQUI */
-    return 0;
+    return (base * altura) / 2;
 }
 
 /* O main abaixo so e usado no "make run". Os testes ignoram ele. */

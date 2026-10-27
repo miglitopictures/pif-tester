@@ -19,8 +19,7 @@
 #define PI 3.141593
 
 float graus_para_radianos(float graus) {
-    /* SEU CODIGO AQUI */
-    return 0;
+    return graus * (PI / 180.0);
 }
 
 /* O main abaixo so e usado no "make run". Os testes ignoram ele. */

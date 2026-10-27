@@ -19,8 +19,7 @@
 #include <stdio.h>
 
 int face_do_dado(int x) {
-    /* SEU CODIGO AQUI */
-    return 0;
+    return x % 6 + 1;
 }
 
 /* O main abaixo so e usado no "make run". Os testes ignoram ele. */

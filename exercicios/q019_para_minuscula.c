@@ -23,7 +23,7 @@
 
 char para_minuscula(char c) {
     /* SEU CODIGO AQUI */
-    return '?';
+    return c + 32;
 }
 
 /* O main abaixo so e usado no "make run". Os testes ignoram ele. */

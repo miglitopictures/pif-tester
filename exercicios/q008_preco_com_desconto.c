@@ -20,7 +20,7 @@
 
 float preco_com_desconto(float preco, float pct) {
     /* SEU CODIGO AQUI */
-    return -1;
+    return preco - (preco * pct / 100);
 }
 
 /* O main abaixo so e usado no "make run". Os testes ignoram ele. */

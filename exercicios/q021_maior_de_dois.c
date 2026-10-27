@@ -18,8 +18,7 @@
 #include <stdio.h>
 
 int maior_de_dois(int a, int b) {
-    /* SEU CODIGO AQUI */
-    return -999;
+    return a > b ? a : b;
 }
 
 /* O main abaixo so e usado no "make run". Os testes ignoram ele. */

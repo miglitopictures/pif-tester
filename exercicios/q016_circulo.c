@@ -19,13 +19,11 @@
 #define PI 3.141593
 
 float area_circulo(float r) {
-    /* SEU CODIGO AQUI */
-    return 0;
+    return PI * r * r;
 }
 
 float circunferencia(float r) {
-    /* SEU CODIGO AQUI */
-    return 0;
+    return 2 * PI * r;
 }
 
 /* O main abaixo so e usado no "make run". Os testes ignoram ele. */
