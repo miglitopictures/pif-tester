@@ -21,9 +21,39 @@
 #include <stdio.h>
 
 int soma_digitos_3(int n) {
-    /* SEU CODIGO AQUI */
-    return 0;
+    int soma = 0;
+    // vamos imaginar o numero 362: 
+
+    // n = 362
+    // somamos terceiro digito (2)
+    soma += n % 10; // 362 % 10 = 2
+    // descartamos digito
+    n /= 10; // 362 / 10 = 36
+    
+    // n = 36
+    // somamos terceiro digito (6)
+    soma += n % 10; // 36 % 10 = 6
+    // descartamos digito
+    n /= 10; // 36 / 10 = 3
+
+    // n = 3
+    // somamos primeiro digito
+    soma += n; 
+
+    return soma; // retornamos a soma
 }
+
+// dito isso, podemos generalizar um pouco
+int soma_digitos(int n) {
+    int soma = 0;
+    while (n >= 10) {
+        soma = soma + (n % 10);
+        n = n / 10;
+    }
+    soma = soma + n;
+    return soma;
+}
+
 
 /* O main abaixo so e usado no "make run". Os testes ignoram ele. */
 #ifndef PIF_TEST
